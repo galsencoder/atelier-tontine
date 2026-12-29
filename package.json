@@ -1,0 +1,14 @@
+{
+  "name": "atelier-tontine",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Galsen Code : rendre fiable le programme Python d'une tontine.",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node atelier/serveur.js",
+    "verifier": "node atelier/verifier.js"
+  }
+}

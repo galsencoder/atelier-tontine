@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atelier Galsen Code</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <span id="logo"></span>
+    <p id="etat" role="status">Première vérification…</p>
+  </header>
+  <nav id="onglets" aria-label="Affichage">
+    <button type="button" data-vue="mission" aria-pressed="true">Mission</button>
+    <button type="button" data-vue="direct" aria-pressed="false">En direct</button>
+  </nav>
+  <div id="cadre" data-vue="mission">
+    <main>
+      <ol id="etapes" aria-label="Les étapes de la mission"></ol>
+      <p id="annonce" hidden></p>
+      <article id="mission"></article>
+    </main>
+    <aside aria-labelledby="titre-direct">
+      <p id="titre-direct"></p>
+      <div id="direct"></div>
+    </aside>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+{
+  "name": "Galsen Code : La tontine",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "forwardPorts": [
+    4321
+  ],
+  "portsAttributes": {
+    "4321": {
+      "label": "Atelier",
+      "onAutoForward": "openPreview"
+    }
+  },
+  "otherPortsAttributes": {
+    "onAutoForward": "silent"
+  },
+  "postAttachCommand": {
+    "atelier": "npm start"
+  },
+  "customizations": {
+    "codespaces": {
+      "openFiles": [
+        "tontine/calculs.py"
+      ]
+    },
+    "vscode": {
+      "extensions": [
+        "ms-python.python"
+      ],
+      "settings": {
+        "files.autoSave": "off",
+        "chat.disableAIFeatures": true,
+        "workbench.secondarySideBar.defaultVisibility": "hidden",
+        "git.openRepositoryInParentFolders": "never",
+        "workbench.startupEditor": "none"
+      }
+    }
+  }
+}
