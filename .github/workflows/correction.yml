@@ -11,6 +11,8 @@ permissions:
 jobs:
   correction:
     name: Toutes les étapes
+    # Seulement dans les copies des élèves : dans le modèle, la mission n'est pas faite.
+    if: ${{ !github.event.repository.is_template }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

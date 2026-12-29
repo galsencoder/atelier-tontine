@@ -48,4 +48,8 @@ GitHub offre un nombre d'heures Codespaces limité chaque mois.
 | `tontine/` | Le programme de la trésorière et ses données. C'est ici que vous travaillez. |
 | `atelier/` | Les étapes et la correction. Ne le modifiez pas. |
 
-Une mission de [Galsen Code](https://galsencode.com).
+## Améliorer cette mission
+
+Une consigne peu claire, un indice à ajouter, une faute ? Lisez [le guide](https://github.com/galsencoder/.github/blob/main/CONTRIBUTING.md), puis [écrivez-nous](https://github.com/galsencoder/atelier-tontine/issues/new/choose). **Les erreurs du code sont voulues** : elles se réparent dans votre copie, pas ici.
+
+Le code est sous [licence MIT](LICENSE). Une mission de [Galsen Code](https://galsencode.com).
