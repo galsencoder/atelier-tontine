@@ -13,8 +13,8 @@ Vous utilisez les outils des professionnels : VS Code, Git, GitHub et une correc
    Votre copie sera publique : pour cacher votre adresse, ouvrez [les réglages d'e-mail](https://github.com/settings/emails) et activez **Keep my email addresses private**.
 2. En haut de cette page, cliquez sur **Use this template**, puis **Create a new repository**. Choisissez **Public**. Vous avez maintenant votre propre copie.
 3. Dans votre copie : bouton **Code**, onglet **Codespaces**, puis **Create codespace on main**.
-4. Attendez une à deux minutes. Une page s'ouvre à côté de votre code.
-5. GitHub y affiche d'abord un avertissement en anglais, car la page vient de votre propre espace de travail. Descendez et cliquez sur **Continue** : l'atelier apparaît.
+4. Attendez une à deux minutes. Si VS Code demande de faire confiance au dossier, c'est votre copie : cliquez sur **Approuver le dossier et continuer** (**Trust Folder & Continue** en anglais).
+5. Une page s'ouvre à côté de votre code. GitHub y affiche d'abord un avertissement en anglais, car la page vient de votre propre espace de travail. Descendez et cliquez sur **Continue** : l'atelier apparaît.
 
 L'atelier ne s'affiche pas ? Ouvrez l'onglet **Ports** de VS Code, puis cliquez sur l'adresse du port 4321.
 
